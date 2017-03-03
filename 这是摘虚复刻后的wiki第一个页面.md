@@ -1,0 +1,2 @@
+Welcome to the writer004 wiki!
+这是摘虚复刻后的wiki第一个页面这是摘虚复刻后的wiki第一个页面这是摘虚复刻后的wiki第一个页面
